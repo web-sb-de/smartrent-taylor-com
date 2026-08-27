@@ -1,0 +1,168 @@
+{
+  "/": {
+    "cover": "/cover.min.webp",
+    "title": "Start",
+    "description": "Willkommen bei Ergotherapie Brunner in Pocking. Wir bieten professionelle Ergotherapie bei motorischen oder neurologischen Problemen. Jetzt Termin vereinbaren!",
+    "icon": "home",
+    "weight": 1,
+    "date": null,
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": null,
+    "children": [
+      "/404",
+      "/anhaenger",
+      "/kontakt",
+      "/datenschutz",
+      "/impressum"
+    ]
+  },
+  "/404": {
+    "cover": "/cover.min.webp",
+    "title": "404 - Seite nicht gefunden",
+    "description": "Die angeforderte Seite konnte nicht gefunden werden.",
+    "icon": "info",
+    "weight": 1,
+    "date": null,
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/",
+    "children": []
+  },
+  "/anhaenger": {
+    "cover": "/cover.min.webp",
+    "title": "Anhänger",
+    "description": "Übersicht über unsere Anhänger, die Sie bei uns mieten können.",
+    "icon": "local_shipping",
+    "weight": 2,
+    "date": null,
+    "navbar": true,
+    "sitemap": {
+      "priority": 0.9
+    },
+    "list": false,
+    "kategorien": [],
+    "parent": "/",
+    "children": [
+      "/anhaenger/auto",
+      "/anhaenger/boot",
+      "/anhaenger/motorrad",
+      "/anhaenger/pkw"
+    ]
+  },
+  "/datenschutz": {
+    "cover": "/cover.min.webp",
+    "title": "Datenschutz",
+    "description": "Unsere Datenschutz&shy;erklärung informiert Sie umfassend über den Schutz Ihrer Daten und Ihre Rechte auf dieser Webseite.",
+    "icon": "lock",
+    "weight": 100,
+    "date": null,
+    "header": false,
+    "sitemap": {
+      "priority": 0.1
+    },
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/",
+    "children": []
+  },
+  "/impressum": {
+    "cover": "/cover.min.webp",
+    "title": "Impressum",
+    "description": "Das Impressum der Ergotherapie-Praxis Ergo-Brunner in Pocking: Hier finden Sie alle gesetzlich vorgeschriebenen rechtlichen Informationen und Kontaktdaten.",
+    "icon": "info",
+    "weight": 100,
+    "date": null,
+    "sitemap": {
+      "priority": 0.1
+    },
+    "list": false,
+    "navbar": false,
+    "kategorien": [],
+    "parent": "/",
+    "children": []
+  },
+  "/kontakt": {
+    "cover": "/cover.min.webp",
+    "title": "Kontakt",
+    "description": "Kontaktieren Sie Ergo-Brunner in Pocking für Fragen oder Terminvereinbarungen. Hier finden Sie unsere Adresse, Telefonnummer, E-Mail und Anfahrtsplan. Wir freuen uns auf Sie.",
+    "icon": "contact",
+    "weight": 4,
+    "date": null,
+    "navbar": true,
+    "sitemap": {
+      "priority": 0.9
+    },
+    "list": false,
+    "kategorien": [],
+    "parent": "/",
+    "children": []
+  },
+  "/anhaenger/auto": {
+    "cover": "/cover.min.webp",
+    "title": "Autoanhänger",
+    "description": "Hier finden Sie Details zu unseren Autoanhänger, den Sie bei uns mieten können.",
+    "icon": "local_shipping",
+    "weight": 1,
+    "date": null,
+    "sitemap": {
+      "priority": 0.9
+    },
+    "navbar": false,
+    "list": false,
+    "kategorien": [],
+    "parent": "/anhaenger",
+    "children": []
+  },
+  "/anhaenger/boot": {
+    "cover": "/cover.min.webp",
+    "title": "Bootanhänger",
+    "description": "Hier finden Sie Details zu unseren Bootanhänger, den Sie bei uns mieten können.",
+    "icon": "local_shipping",
+    "weight": 1,
+    "date": null,
+    "sitemap": {
+      "priority": 0.9
+    },
+    "navbar": false,
+    "list": false,
+    "kategorien": [],
+    "parent": "/anhaenger",
+    "children": []
+  },
+  "/anhaenger/motorrad": {
+    "cover": "/cover.min.webp",
+    "title": "Motorradanhänger",
+    "description": "Hier finden Sie Details zu unseren Motorradanhänger, den Sie bei uns mieten können.",
+    "icon": "local_shipping",
+    "weight": 1,
+    "date": null,
+    "sitemap": {
+      "priority": 0.9
+    },
+    "navbar": false,
+    "list": false,
+    "kategorien": [],
+    "parent": "/anhaenger",
+    "children": []
+  },
+  "/anhaenger/pkw": {
+    "cover": "/cover.min.webp",
+    "title": "PKW-Anhänger",
+    "description": "Hier finden Sie Details zu unseren PKW-Anhänger, den Sie bei uns mieten können.",
+    "icon": "local_shipping",
+    "weight": 1,
+    "date": null,
+    "sitemap": {
+      "priority": 0.9
+    },
+    "navbar": false,
+    "list": false,
+    "kategorien": [],
+    "parent": "/anhaenger",
+    "children": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Anhänger",
+  "description": "Übersicht über unsere Anhänger, die Sie bei uns mieten können.",
+  "icon": "local_shipping",
+  "navbar": true,
+  "weight": 2,
+  "sitemap": {
+    "priority": 0.9
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Bootanhänger",
+  "description": "Hier finden Sie Details zu unseren Bootanhänger, den Sie bei uns mieten können.",
+  "icon": "local_shipping",
+  "navbar": false,
+  "weight": 1,
+  "sitemap": {
+    "priority": 0.9
+  }
+}

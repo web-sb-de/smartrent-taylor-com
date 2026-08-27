@@ -1,0 +1,22 @@
+{
+  "site_name": "Smartrent Taylor",
+  "author": "Smartrent Taylor",
+  "url": "https://smartrent-taylor.com",
+  "keywords": ["Anhänger", "Vermietung", "Braunau", "Passau"],
+  "address": "Bergham 16",
+  "city": "St.Peter am Hart",
+  "zip": "4963",
+  "region": "OÖ",
+  "country": "AT",
+  "latitude": "48.2627513151667",
+  "longitude": "13.129856597256254",
+  "telephone": "",
+  "email": "smartrenttayor@gmail.com",
+  "bg": "#ffffff",
+  "text": "#000000",
+  "surface": "#34766911",
+  "btn": "#347669",
+  "btn_text": "#ffffff",
+  "btn_tonal": "#34766911",
+  "btn_tonal_text": "#000000"
+}

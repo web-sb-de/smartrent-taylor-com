@@ -1,0 +1,10 @@
+{
+  "title": "PKW-Anhänger",
+  "description": "Hier finden Sie Details zu unseren PKW-Anhänger, den Sie bei uns mieten können.",
+  "icon": "local_shipping",
+  "navbar": false,
+  "weight": 1,
+  "sitemap": {
+    "priority": 0.9
+  }
+}
