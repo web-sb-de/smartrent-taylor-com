@@ -6,12 +6,18 @@
 ---
 # SmartRent Taylor in Braunau und Umgebung
 Wir vermieten Anhänger für jeden Zweck, ob für den Transport von Möbeln, Gartenabfällen oder anderen Gütern. Unsere Anhänger sind robust, zuverlässig und einfach zu handhaben.
-[E-Mail schreiben](mailto:smartrenttayor@gmail.com) 
-[Anrufen](tel:+498531135880) 
-[Whatsapp](https://wa.me/498531135880)
-[Anfahrt planen](https://www.google.com/maps?q=SmartRent+Taylor,+Bergham+16,+4963+St.Peter+am+Hart)
+[Kontaktieren Sie uns](/kontakt) 
 ---
 --
+-
+-
+## Anhänger im Überblick
+Wir bieten eine Vielzahl von Anhängern für unterschiedliche Zwecke an.
+![](/anhaenger/pkw/cover.min.webp)
+![](/anhaenger/auto/cover.min.webp)
+![](/anhaenger/motorrad/cover.min.webp)
+![](/anhaenger/boot/cover.min.webp)
+[Anhänger ansehen](/anhaenger)
 -
 -
 ## Häufige Fragen
