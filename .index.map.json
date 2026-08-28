@@ -2,7 +2,7 @@
   "/": {
     "cover": "/cover.min.webp",
     "title": "Start",
-    "description": "Willkommen bei Ergotherapie Brunner in Pocking. Wir bieten professionelle Ergotherapie bei motorischen oder neurologischen Problemen. Jetzt Termin vereinbaren!",
+    "description": "Willkommen bei SmartRent Taylor! Der Anhängervermietung in Braunau und Umgebung.",
     "icon": "home",
     "weight": 1,
     "date": null,
@@ -72,7 +72,7 @@
   "/impressum": {
     "cover": "/cover.min.webp",
     "title": "Impressum",
-    "description": "Das Impressum der Ergotherapie-Praxis Ergo-Brunner in Pocking: Hier finden Sie alle gesetzlich vorgeschriebenen rechtlichen Informationen und Kontaktdaten.",
+    "description": "Das Impressum von SmartRent Taylor. Hier finden Sie alle rechtlichen Informationen zu unserem Unternehmen.",
     "icon": "info",
     "weight": 100,
     "date": null,
@@ -88,7 +88,7 @@
   "/kontakt": {
     "cover": "/cover.min.webp",
     "title": "Kontakt",
-    "description": "Kontaktieren Sie Ergo-Brunner in Pocking für Fragen oder Terminvereinbarungen. Hier finden Sie unsere Adresse, Telefonnummer, E-Mail und Anfahrtsplan. Wir freuen uns auf Sie.",
+    "description": "Kontaktieren Sie uns! Wir freuen uns auf Sie.",
     "icon": "contact",
     "weight": 4,
     "date": null,
