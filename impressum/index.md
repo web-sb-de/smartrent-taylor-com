@@ -8,7 +8,6 @@ Bergham 16
 ### Vertreten durch
 Rene Taylor
 ### Kontakt
-Telefon: +49 8531 135880  
 E-Mail: smartrenttayor@gmail.com
 -
 -

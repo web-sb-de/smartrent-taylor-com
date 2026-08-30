@@ -1,19 +1,24 @@
 -
-# Autoanhänger
-![Cover](/cover.min.webp)
-Preis ab 65€/Tag
+# PKW-Anhänger
+![](cover.min.webp)
+![](img4.min.webp)
+![](img1.min.webp)
+![](img2.min.webp)
+![](img3.min.webp)
 -
 -
 ## Beschreibung
-Führerscheinklasse: BE-Füherschein
-Zulässiges Gesamtgewicht 3000Kg
-Nutzlast:2330kg
-Eigengewicht:770Kg
-Länge: 4600mm
-Breite:2200mm
-Der Anhänger ist Kippbar und hat eine Seilwinde montiert.
+Preis: 45€/Tag
 
-Dieser Autoanhänger ist wie ein Zauberkoffer für dein Auto – er schluckt alles, was du ihm vorschiebst! Egal, ob du eine Party für 100 Leute planst oder einfach nur einen ganzen Berg von Kisten schleppen musst.
+Führerscheinklasse: B
+
+Länge: 3,00m
+Höhe: 1,85m
+Breite: 1,55m
+
+Die Plane schützt die Ladefläche zuverlässig vor Witterungseinflüssen. 
+Perfekt für Umzüge, da er mit dem normalen B-Führerschein gefahren werden darf.
 
 Spanngurte wenn benötigt natürlich auch erhältlich.
+[Kontakt aufnehmen](/kontakt) 
 -

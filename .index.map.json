@@ -103,9 +103,9 @@
   },
   "/anhaenger/auto": {
     "cover": "/cover.min.webp",
-    "title": "Autoanhänger",
+    "title": "Auto-Anhänger",
     "description": "Hier finden Sie Details zu unseren Autoanhänger, den Sie bei uns mieten können.",
-    "icon": "local_shipping",
+    "icon": "fire_truck",
     "weight": 1,
     "date": null,
     "sitemap": {
@@ -119,9 +119,9 @@
   },
   "/anhaenger/boot": {
     "cover": "/cover.min.webp",
-    "title": "Bootanhänger",
+    "title": "Boot-Anhänger",
     "description": "Hier finden Sie Details zu unseren Bootanhänger, den Sie bei uns mieten können.",
-    "icon": "local_shipping",
+    "icon": "directions_boat",
     "weight": 1,
     "date": null,
     "sitemap": {
@@ -135,9 +135,9 @@
   },
   "/anhaenger/motorrad": {
     "cover": "/cover.min.webp",
-    "title": "Motorradanhänger",
+    "title": "Motorrad-Anhänger",
     "description": "Hier finden Sie Details zu unseren Motorradanhänger, den Sie bei uns mieten können.",
-    "icon": "local_shipping",
+    "icon": "two_wheeler",
     "weight": 1,
     "date": null,
     "sitemap": {

@@ -3,23 +3,31 @@
 Wir bieten eine Vielzahl von Anhängern für unterschiedliche Zwecke an. 
 ==
 ---
-![Autoanhänger](/anhaenger/auto/cover.min.webp)
-### Auto
-[Mehr erfahren](/anhaenger/auto/)
----
----
 ![PKW-Anhänger](/anhaenger/pkw/cover.min.webp)
-### PKW
+### PKW-Anhänger
+Führerscheinklasse: B
+45€ / Tag
 [Mehr erfahren](/anhaenger/pkw/)
 ---
 ---
+![Autoanhänger](/anhaenger/auto/cover.min.webp)
+### Auto-Anhänger
+Führerscheinklasse: BE
+65€ / Tag
+[Mehr erfahren](/anhaenger/auto/)
+---
+---
 ![Motorradanhänger](/anhaenger/motorrad/cover.min.webp)
-### Motorrad    
+### Motorrad-Anhänger 
+Führerscheinklasse: B
+40€ / Tag
 [Mehr erfahren](/anhaenger/motorrad/)
 ---
 ---
 ![Bootanhänger](/anhaenger/boot/cover.min.webp)
-### Boot
+### Boot-Anhänger
+Führerscheinklasse: B
+45€ / Tag
 [Mehr erfahren](/anhaenger/boot/)
 ---
 ==
