@@ -8,7 +8,7 @@
 -
 -
 ## Beschreibung
-Preis: 45€/Tag
+Preis: 45€ / Tag
 
 Führerscheinklasse: B
 
