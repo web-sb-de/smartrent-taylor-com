@@ -9,7 +9,7 @@
 -
 ## Beschreibung
 Preis: 40€ / Tag
-Führerscheinklasse: B-Führerschein
+Führerscheinklasse: B
 
 Der 2-fach Motorradanhänger ist ein praktisches Transportmittel für zwei Motorräder. Er bietet eine stabile Plattform mit sicheren Befestigungsmöglichkeiten, um Motorräder sicher zu transportieren. Ideal für den Einsatz auf langen Strecken und für Motorradenthusiasten.
 

@@ -22,11 +22,11 @@ Wir bieten eine Vielzahl von Anhängern für unterschiedliche Zwecke an.
 -
 ## Häufige Fragen
 Q: Wie lange kann ich den Anhänger mieten?
-A: Unsere Mietzeiträume reichen von Stunden bis zu mehreren Tagen oder Wochen. Wir passen uns flexibel Ihren Bedürfnissen an.
+A: Unsere Mietzeiträume reichen von Stunden bis zu mehreren Wochen. Wir passen uns flexibel Ihren Bedürfnissen an.
 Q: Wie erfolgt die Abholung und Rückgabe?
-A: Sie können das Mietobjekt bei uns abholen und nach Mietende zurückbringen. Wir bieten auch eine Lieferoption gegen Aufpreis an.
+A: Sie können das Mietobjekt bei uns flexibel nach Absprache abholen und zurückbringen. Wir bieten auch eine Lieferoption gegen Aufpreis an.
 Q: Ist eine Kaution erforderlich?
-A: Ja, eine Kaution ist erforderlich. Sie liegt zwischen 100 € und 500 €, abhängig vom Mietobjekt.
+A: Nein, in der Regel ist keine Kaution erforderlich. Wir behalten uns jedoch das Recht vor, eine Kaution zu verlangen, insbesondere bei längeren Mietzeiten oder Transporten ins Ausland.
 Q: Was passiert bei Beschädigung?
 A: Bitte informieren Sie uns sofort. Schäden werden begutachtet und ggf. durch die Kaution oder Versicherung gedeckt.
 Q: Brauche ich eine Versicherung?
