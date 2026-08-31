@@ -27,8 +27,8 @@ Q: Wie erfolgt die Abholung und Rückgabe?
 A: Sie können das Mietobjekt bei uns flexibel nach Absprache abholen und zurückbringen. Wir bieten auch eine Lieferoption gegen Aufpreis an.
 Q: Ist eine Kaution erforderlich?
 A: Nein, in der Regel ist keine Kaution erforderlich. Wir behalten uns jedoch das Recht vor, eine Kaution zu verlangen, insbesondere bei längeren Mietzeiten oder Transporten ins Ausland.
-Q: Was passiert bei Beschädigung?
-A: Bitte informieren Sie uns sofort. Schäden werden begutachtet und ggf. durch die Kaution oder Versicherung gedeckt.
-Q: Brauche ich eine Versicherung?
-A: Eine Grundversicherung ist meist im Preis inbegriffen. Für zusätzliche Deckung empfehlen wir eine eigene Zusatzversicherung.
+Q: Wo sind alle Bedingungen geregelt?
+A: Alle Regelungen, Rechte und Pflichten sind verbindlich im jeweiligen Mietvertrag festgehalten.
+Q: Was passiert bei einem Schaden?
+A: Schäden sind unverzüglich zu melden, alles Weitere regeln die Bestimmungen des Mietvertrags.
 -
